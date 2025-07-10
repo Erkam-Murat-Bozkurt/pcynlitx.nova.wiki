@@ -20,6 +20,7 @@ In the introduction of the pcynlitx nova platform, the start point must be descr
 
 The current version of the pcynlitx nova can generate automatically either a C++ build system including classical GNU-Makefiles with related scripts in a hieracical directory order or CMAKE configuration files for your git repository. Therefore, pcynlitx nova can also be named as automatic C++ build system configuration file generator. The main objective of the pcynlitx project is to develope the software development tools and/or libraries simplifying C++ software development process. Similarly, on the pcynlitx nova platform, the software developer only specifies the directories in which the source files and libraries exist by means of a graphical user interface and the pcynlitx nova platform produces C++ build system and/or configuration files. In other words, the sofware developer only selects the directories from a gui panel and then, the build systems are constructed automatically. On the next sections, the construction mechanism of the pcynlitx nova platform will be given. 
 
-## How does pcynlix nove produce dependency information ?
 
-The pcynlitx platform works in a cooperation with git version control system.
+## How does pcynlix nova produce dependency information ?
+
+The pcynlitx nova platform has two main components. The first one is a graphical user interface and the second one is kernel. The graphical user interface is used in order to collect directory and compiler informations and managing the interraction between the user and kernel (printing the preferences, starting the build operations ext ). The kernel of the pcynlitx platform reads the source code of the git local repository and it works in a cooperation with git version control system. In this process, git version control system gives information about the paths of the source files which belong the local git repository.
