@@ -1,20 +1,5 @@
 
-
-# Welcome to the pcynlitx.nova wiki!
-
-My name is Erkam Murat Bozkurt and I am a software engineer who developing special and innovative software solutions. I have developed every components and sub-systems of the pcynlitx nova platform by my self with limited time and resources. Therefore, the platform still is under development and it needs more tests and development effort. You can contact me any time with by email, linkedin or any social media. In addition to the documents which are given in this wiki pages, you can find video lectures and some technical documentations from the project web page which its link is given in below.  
-
-WEB-PAGE: [PCYNLITX NOVA](https://www.pcynlitx.com/build_system_generator)
-
-* pcynlitx.help@gmail.com
-* erkam@pcynlitx.com
-* https://www.linkedin.com/in/erkam-murat-bozkurt
-
-
-
-
-
-# What is pcynlitx nova
+# What is pcynlitx nova ?
 
 In the introduction of the pcynlitx nova platform, the start point must be description of the pcynlitx nova platform. In fact, pcynlitx nova is not a classical C++ build system. Instead, it is an innovative software development tool providing an infrastructure for automaticaly build and/or compile C++ source codes with their dependencies without writing any configuration file or code. 
 
