@@ -2,12 +2,20 @@
 
 # Welcome to the pcynlitx.nova wiki!
 
-In addition ot the documents given in this wiki pages, you can find video lectures and technical documentations from the project web page which its link is given in below.  
+My name is Erkam Murat Bozkurt and I am a software engineer who developing special and innovative software solutions. I have developed every components and sub-systems of the pcynlitx nova platform by my self with limited time and resources. Therefore, the platform still is under development and it needs more tests and development effort. You can contact me any time with by email, linkedin or any social media. In addition to the documents which are given in this wiki pages, you can find video lectures and some technical documentations from the project web page which its link is given in below.  
 
 WEB-PAGE: [PCYNLITX NOVA](https://www.pcynlitx.com/build_system_generator)
 
+* pcynlitx.help@gmail.com
+* erkam@pcynlitx.com
+* https://www.linkedin.com/in/erkam-murat-bozkurt
+
+
+
+
+
 ## What is pcynlitx nova
 
-In the learning process pf the pcynlitx nova platform, the start point must be description of the pcynlitx nova platform. In fact, pcynlitx nova is a classical C++ build system. Instead, it is an innovative software development platform providing an infrastructure for automaticaly build and/or compile C++ source codes with their dependencies without writing any configuration file or code. 
+In the introduction of the pcynlitx nova platform, the start point must be description of the pcynlitx nova platform. In fact, pcynlitx nova is not a classical C++ build system. Instead, it is an innovative software development tool providing an infrastructure for automaticaly build and/or compile C++ source codes with their dependencies without writing any configuration file or code. 
 
-The current version of the pcynlitx nova can generate automatically either a C++ build system including classical GNU-Makefiles with related scripts in a hieracical directory order or CMAKE configuration files for your git repository.  
+The current version of the pcynlitx nova can generate automatically either a C++ build system including classical GNU-Makefiles with related scripts in a hieracical directory order or CMAKE configuration files for your git repository. Therefore, pcynlitx nova can also be named as automatic C++ build system configuration file generator. The main objective of the pcynlitx project is to develope the software development tools and/or libraries simplifying C++ software development process. Similarly, on the pcynlitx nova platform, the software developer only specifies the directories in which the source files and libraries exist by means of a graphical user interface and the pcynlitx nova platform produces C++ build system and/or configuration files. 
