@@ -15,6 +15,4 @@
 
 <p align="justify"> The pcynlitx nova platform has two main components. The first one is a graphical user interface and the second one is kernel. The graphical user interface is used in order to collect directory and compiler informations and managing the interraction between the user and kernel (printing the preferences, starting the build operations ext ). The kernel works in a cooperation with git version control system. In this process, the git version control system gives information about the paths of the source files which belong the local git repository. Then, the kernel reads the source files and extracts dependency information. The pcynlitx kernel performs much of the works in parallel and therefore, dependency determination process is done in a reasonable time period. </p>
 
-
-<img width="670" height="600" alt="pcynlitx_kernel" src="https://github.com/user-attachments/assets/bbf3b262-3a09-427f-b091-0ecf0d15cbba" />
-
+<img width="785" height="700" alt="pcynlitx_kernel" src="https://github.com/user-attachments/assets/e7a33a79-32cc-4f98-b011-25aa1fcd0e7f" />
