@@ -1,9 +1,9 @@
 
-# What is pcynlitx nova ?
+# WHAT IS PCYNLITX NOVA BASICALLY ?
 
 <p align="justify"> In the introduction of the pcynlitx nova platform, the start point must be description of the pcynlitx nova platform. In fact, pcynlitx nova is not a classical C++ build system. Instead, it is an innovative software development tool providing an infrastructure for automaticaly build and/or compile C++ source codes with their dependencies without writing any configuration file or code. </p>
 
-<p align="justify">The current version of the pcynlitx nova can generate automatically either a C++ build system including classical GNU-Makefiles with related scripts in a hieracical directory order or CMAKE configuration files for your git repository. Therefore, pcynlitx nova can also be named as automatic C++ build system configuration file generator. The main objective of the pcynlitx project is to develope the software development tools and/or libraries simplifying C++ software development process. Similarly, on the pcynlitx nova platform, the software developer only specifies the directories in which the source files and libraries exist by means of a graphical user interface and the pcynlitx nova platform produces C++ build system and/or configuration files. In other words, the sofware developer only selects the directories from a gui panel and then, the build systems are constructed automatically. On the next sections, the construction mechanism of the pcynlitx nova platform will be given.  </p>
+<p align="justify">The current version of the pcynlitx nova can generate automatically either a C++ build system including classical GNU-Makefiles with related scripts in a hieracical directory order or CMAKE configuration files for your git repository. Therefore, pcynlitx nova can also be named as automatic C++ build system configuration file generator. The main objective of the pcynlitx project is to develope the software development tools and/or libraries simplifying C++ software development process. Similarly, on the pcynlitx nova platform, the software developer only specifies the directories in which the source files and libraries exist by means of a__ graphical user interface and the pcynlitx nova platform produces C++ build system and/or configuration files. In other words, the sofware developer only selects the directories from a gui panel and then, the build systems are constructed automatically. On the next sections, the construction mechanism of the pcynlitx nova platform will be given.  </p>
 
 <p align="justify">In addition to this, you can also you pcynlitx nova gui as a classical text editor </p>
 
@@ -17,14 +17,14 @@
 
 <img width="785" height="700" alt="pcynlitx_kernel" src="https://github.com/user-attachments/assets/e7a33a79-32cc-4f98-b011-25aa1fcd0e7f" />
 
-# How pcynlitx nova produce C++ build systems ( a brief explanation )
+# C++ build system production process ( a brief explanation )
 
 <p align="justify"> In fact, automatic build system construction is performed in several steps. Although the actual construction process is more complex, I have listed some steps which are followed on the automatic build system construction. </p>
 
-1. **Project file construction:** The user enters preferences from a GUI panel and a descriptor file (or a project file, I am not sure which is better naming ) is constructed automatically.
+1. **Project file construction:** The user enters preferences from a GUI panel and a descriptor file (or a project file ) is constructed automatically.
 2. **Project file reading:** The preferences are read by a subsystem of the kernel.
 3. **Receiveing the project file list from git:** The list of files existing on the project repository and their paths are received from the git version control system.
-4. **Determination of the type of the files:** A meta‐program determines the type of the files existing on the repository in terms of source file relation. In other words, the meta program determines whether the files are source files or other kinds of file.
+4. **Determination of the type of the files:** The meta‐program which is in fact a software component of the pcynlitx nova platform determines the type of the files existing on the repository in terms of source file relation. In other words, the meta program determines whether the files are source files or other kinds of file.
 5. **Reading the source files:** The source files are read line by line and their contexts are stored in to the memory as a proper data structure.
 6. **Dependency determination:** The header declarations of the source files are determined and the dependencies of the each header existing on the source code is determined recursively. ( In addition to this,the C++ modules will be added in the future. I have started from the headers for backward compatibility )
 7. **Build System Construction:** After dependencies determined, build systems and/or configuration files are written.
