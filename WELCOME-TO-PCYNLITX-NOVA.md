@@ -34,3 +34,10 @@ CMAKE Software build system.
 
 <br /><br />
 
+# The installation of the platform
+
+The pcynlitx nova platform has its own installer and the following the instructions is sufficient for installation
+<br /><br />
+<img width="697" height="571" alt="Installer" src="https://github.com/user-attachments/assets/0de97744-36f8-48d9-9124-2d67f825d32c" />
+
+
