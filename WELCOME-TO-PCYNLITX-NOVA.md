@@ -24,7 +24,7 @@ Pcynlitx nova platform has a nice graphical user interface. A simple screenshot 
 
 <br /><br />
 
-## PCYNLITX NOVA PLATFORM DEPENDENCIES:
+# Pcynlitx nova dependencies:
 
 **Mingw-w64:** Pcynlitx nova plaform installation software includes an optional mingw-w64 C++ compiler installer. You can install mingw-w64 compiler optionally if it is not installed on your computer.
 
